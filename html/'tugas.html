@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portofolio</title>
+</head>
+<style>
+    *{
+        margin: 0%;
+        padding: 0%;
+
+    }    .container{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+     }
+    .wrapper{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 20px;
+        padding:15px;
+        width:100%;
+        height: 70px;
+        background-color:navy;
+    }
+    .brand{
+        display: flex;
+        font-size: 1.5em;
+        gap: 10px ;
+    }
+      .first{
+        color: rgb(255, 0, 0);
+        font-weight: 900;
+        font-size: 35px;
+        margin-top: 0px;
+        
+    }
+    .mid{
+        color: rgb(255, 255, 255);
+        padding-left: 4px;
+        font-weight: 300;
+        font-size: 25px;
+        margin-top:30px;
+        
+    }
+    .last{
+        color: blue;
+        padding-left: 4px;
+        font-weight: 300;
+        font-size: 25px;
+        margin-top: 50px;
+    }
+    .navigation{
+         display: flex; 
+    
+    }
+    .navigation>li{
+        list-style-type: none;
+        padding: 15px;
+        
+    }
+    .navigation>li>a{
+        color: white;
+        font-size: 20px;
+        text-decoration: none;
+        text-transform: capitalize;
+        margin-right: 100px;
+        border: solid transparent;
+        border-radius:10px;
+        padding: 15px;
+
+      
+    }
+    a:hover{
+        background-color: aqua;
+        color: black;
+        transition: 0.5s ease;
+        box-shadow: 0 0 50px;
+    }
+    .poto{
+        display: flex;
+    }
+  .diii{
+        height:350px;
+        width: 350px;
+        border-radius: 50%;
+        margin-top: 100px;
+        margin-left: 600px;
+        box-shadow: 0 0 50px ;
+        flex-wrap: wrap;
+    }
+    
+    .contact{
+        padding-left: 620px;
+        padding-top: 100px;
+        font-weight: bold;
+        font-size: 30px;
+    }
+
+       .btn2{
+        padding: 15px 28px;
+        background-color:orangered;
+        color: aliceblue;
+        border: 2px solid transparent;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: 600;
+        transition: 0.5s ease;
+        text-decoration: none;
+        margin-left: 700px;
+        margin-top: 50px;
+    }
+     .btn2:hover{
+        color: black;
+        background-color: aliceblue;
+        border: 2px solid orangered;
+         box-shadow: 0 0 25px orangered;
+     
+    }
+.project{
+    background-color: rgb(0, 0, 0);
+  margin-top: 20px;
+  height: 500px;
+  color: rgb(5, 5, 5);
+}
+.project>h2{
+    padding-left: 30px;
+    padding-top: 30px;
+    color: aliceblue;
+}
+
+.project-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    flex-basis: 400px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-left: 30px;
+}
+.ppp{
+    width: 390px;
+   
+}
+footer{
+    text-align: center;
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 0, 0);
+    margin-top: 20px;
+     border-radius: 8px;
+}
+</style>
+<body>
+         <div class="container">
+        <nav class="wrapper">
+            <div class="brand">
+               <div class="first">Robbin</div>
+               <div class="mid">Van</div>
+               <div class="last">Denboacsh</div>    
+            </div>
+            <ul class="navigation">
+                <li><a href="">home</a></li>
+                <li><a href="">about</a></li>
+                <li><a href="#">contact</a></li>
+             </ul>
+        </nav>
+    </div>
+    </div>
+    
+    <div class="poto">
+        <img class="diii"src="tanjiro.webp" alt="">
+    </div>
+  
+    <div class="contact">
+        <div class="name">FERDY HARDIANSYAH</div>
+        <div class="nomor">083171715438</div>
+        <div class="ig">@Denboacsh</div>
+    </div>
+ 
+  <div class="btn-box">
+                <button class="btn2">experien</button>
+            </div>  
+
+        <div class="project">
+        <h2>Proyek Saya</h2>
+        <div class="project-cards">
+            <div class="card">
+                <h3>membuat portofolio</h3>
+                <p>Membangun toko online dengan sistem keranjang belanja dan pembayaran.</p>
+                  <img class="ppp "src="tanjiro.webp" alt="">
+            </div>
+            <div class="card">
+                <h3>Landing Page</h3>
+                <p>Landing page modern untuk aplikasi startup dengan tampilan responsif.</p>
+                  <img class="ppp "src="tanjiro.webp" alt="">
+            </div>
+             <div class="card">
+                <h3>Landing Page</h3>
+                <p>Landing page modern untuk aplikasi startup dengan tampilan responsif.</p>
+                <img class="ppp "src="tanjiro.webp" alt="">
+            </div>
+        </div>
+        </div>
+        <footer>@denboacsh</footer>  
+</body>
+</html>

@@ -1,0 +1,46 @@
+*{
+    padding: 0%;
+    margin: 3%;
+}
+.container{
+    border: 2px solid gray;
+    border-radius: 20px;
+    padding: 50px;
+    width: 30%;
+    height: 20%;
+
+}
+.name{
+    font-size: 20px;
+}
+.pw{
+    font-size: 20px;
+}
+.nama{
+    border: 2px solid gray;
+    border-radius:20px ;
+   height: 50px;
+   width: 335px;
+}
+.password{
+    border: 2px solid gray;
+    border-radius:20px ;
+   height: 50px;
+   width: 335px;
+}
+a{
+    border: 2px solid navy;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 30px;
+    padding: 10px;
+    background-color: navy;
+    color: aliceblue;
+    
+}
+a:hover{
+    background-color: aliceblue;
+    color: black;
+    transition: 0.5s ease;
+}
+

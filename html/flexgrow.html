@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout Flex Grow</title>
+<style>
+    body {
+        margin: 20px;
+        font-family: Arial, sans-serif;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    .logo {
+        background: #999;
+        padding: 20px;
+        font-weight: bold;
+        display: flex;
+     
+    }
+    .link{
+        color: white;
+        font-size: 20px;
+        text-decoration: none;
+        text-transform: capitalize;
+        margin-right: 100px;
+        border: solid transparent;
+        border-radius:10px;
+    
+    }
+
+
+    .middle {
+        display: flex;
+        flex: 1;
+    }
+
+    .sidebar {
+        background: #bbb;
+        padding: 20px;
+        width: 200px;
+        opacity: 1;
+    }
+
+  
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        flex: 1; 
+    }
+
+    .header {
+        background: #aaa;
+        padding: 20px;
+        text-align: center;
+        font-weight: bold;
+    }
+
+    .body {
+        background: #ccc;
+        padding: 20px;
+        flex-grow: 1;
+       align-content: center;
+       text-align: center;
+    }
+
+
+    .footer {
+        background: #999;
+        padding: 15px;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+    <div class="logo">
+        <h1>Logo</h1>
+        <div class="link">
+         <a href="">home</a>
+        <a href="">contact</a>
+        <a href="">about</a>
+        </div>
+    </div>
+   
+    <div class="middle">
+        <div class="sidebar">Side bar<br>Navigation</div>
+        <div class="main-content">
+            <div class="header">Header / Banner</div>
+            <div class="body">Body Area</div>
+          
+        </div>
+    </div>
+
+    <div class="footer">Footer</div>
+
+</body>
+</html>

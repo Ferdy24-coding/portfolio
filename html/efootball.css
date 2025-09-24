@@ -1,0 +1,79 @@
+*{
+    margin: 0%;
+    padding: 0%;
+
+}
+h1{
+    padding: 20px;
+}
+p{
+    padding:20px;
+}
+h2{
+    padding: 20px;
+}
+
+    a:hover{
+        background-color: aqua;
+        color: rgba(0, 0, 0, 0.273);
+        transition: 0.5s ease;
+        border-radius: 10px ;
+        padding: 3px;
+    }
+.p{
+    margin-left:50px;
+    list-style-type: none;
+    border: solid 2px ;
+    border-radius:20px ;
+    width: 150px;
+    padding: 10px;
+    font-size: 23px;
+    background-color: navy;
+    margin:10px;
+    
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.pp{
+    margin-left:50px;
+    list-style-type: none;
+    border: solid 2px ;
+    border-radius:20px ;
+    width: 150px;
+    padding: 10px;
+    font-size: 25px;
+    background-color: navy;
+    margin:10px;
+    
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.ppp{
+    margin-left:50px;
+    list-style-type: none;
+    border: solid 2px ;
+    border-radius:20px ;
+    width: 150px;
+    padding: 10px;
+    font-size: 25px;
+    background-color: navy;
+    margin:10px;
+    
+}
+a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.login{
+    font-size: 30px;
+    border: solid 2px ;
+    border-radius: 10px;
+    margin-left: 50px;
+    background-color: navy;
+    color: aliceblue;
+    padding: 15px;
+}
